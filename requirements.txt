@@ -1,0 +1,8 @@
+# PC companion app (esp32_manager.py) and tests
+PyQt6
+telethon
+pysocks
+cryptography
+# optional
+PyQt6-WebEngine
+qrcode
